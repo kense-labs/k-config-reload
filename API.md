@@ -3,8 +3,12 @@
 建议导入名为 `config_reload`。以下为讨论用伪签名，未承诺 K ABI。
 
 ```text
-reload_if_changed(input, options) -> Result
-reload_diagnostic(error) -> Diagnostic
+snapshot_reset(state)
+snapshot_has(state, key) -> bool
+snapshot_get(state, key) -> const u8[:]
+reload_text(data, base, layer, state, err) -> i64
+reload_if_changed(path, base, layer, state, err) -> i64
+reload_diagnostic(rc) -> const u8[:]
 ```
 
 | 契约 | 含义 |

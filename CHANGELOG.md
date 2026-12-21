@@ -2,6 +2,14 @@
 
 All notable changes to `k-config-reload` follow [SemVer 2.0.0](https://semver.org/) and the K ecosystem versioning policy.
 
+## [0.3.0] - 2026-12-21
+
+### Added
+- Added `reload_text`, `snapshot_get`, `snapshot_has`, and `snapshot_reset` to `config_reload`.
+
+### Changed
+- Switched line parsing to a zero-allocation scanner and avoided redundant `Entry` struct copies in `reload_if_changed`.
+
 ## [0.2.2] - 2026-12-21
 
 ### Performance & Verification
